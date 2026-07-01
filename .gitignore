@@ -1,0 +1,34 @@
+# BYTE-Compiled / optimized / DLL files
+pycache/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Tests/Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+#Typecheck/Linters
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Environment Vars
+.env
+.env.*
+
